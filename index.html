@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>听夜 · 隐私政策与技术支持</title>
+<meta name="description" content="听夜（TingYe）隐私政策与技术支持页面。录音、睡眠与健康数据均在本机处理。">
+<style>
+  :root {
+    --bg: #f5f7ff;
+    --card: #ffffff;
+    --text: #1c2038;
+    --secondary: #5b6178;
+    --accent: #4c59d6;
+    --line: rgba(28, 32, 56, 0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #080a1c;
+      --card: #141a2d;
+      --text: #eef0ff;
+      --secondary: #a0a7c2;
+      --accent: #8f9fff;
+      --line: rgba(255, 255, 255, 0.10);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .meta { color: var(--secondary); font-size: 13px; margin-bottom: 28px; }
+  .lead {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 16px 20px;
+    color: var(--secondary);
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+  a.card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    text-decoration: none;
+    color: var(--text);
+  }
+  a.card:hover { border-color: var(--accent); }
+  a.card strong { display: block; font-size: 17px; margin-bottom: 4px; }
+  a.card span { color: var(--secondary); font-size: 14px; }
+  a.card em { color: var(--accent); font-style: normal; float: right; }
+  footer {
+    margin-top: 32px;
+    color: var(--secondary);
+    font-size: 13px;
+    text-align: center;
+  }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>听夜</h1>
+  <div class="meta">本地运行的睡眠记录应用 · com.tanhai.sleep</div>
+
+  <div class="lead">
+    麦克风录音、声音事件识别与睡眠阶段估算全部在设备本机完成。我们不上传录音与健康数据，不投放广告，不进行跨应用追踪。
+  </div>
+
+  <a class="card" href="./privacy-policy.html">
+    <em>→</em>
+    <strong>隐私政策</strong>
+    <span>说明处理哪些数据、系统权限用途、数据存储与删除方式</span>
+  </a>
+
+  <a class="card" href="./support.html">
+    <em>→</em>
+    <strong>技术支持</strong>
+    <span>快速上手、常见问题（录音、健康同步、闹铃、Pro 权益）与联系方式</span>
+  </a>
+
+  <footer>
+    联系开发者：<a href="mailto:th_person_dev@qq.com">th_person_dev@qq.com</a>
+  </footer>
+</main>
+</body>
+</html>
